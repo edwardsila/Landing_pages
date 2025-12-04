@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Wi‑Fi Login</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="container">
+    <div class="top-logo">
+      <img src="assets/wifi-login.svg" alt="Wi‑Fi logo" class="logo large" />
+    </div>
+
+    <div class="card" role="main">
+      <div style="text-align:center;margin-bottom:8px">
+        <h1 style="margin:0">TP-Link</h1>
+        <p class="muted">Enter the password to connect</p>
+      </div>
+
+      <p class="network">Network: <strong>TP-Link</strong></p>
+
+      <form id="loginForm" class="form" autocomplete="off">
+        <label class="field">
+          <span class="label">Password</span>
+          <input id="password" name="password" type="password" placeholder="Enter password" required>
+        </label>
+
+        <button type="submit" class="btn" id="submitBtn">Connect</button>
+      </form>
+
+      <div id="notice" class="notice" aria-live="polite"></div>
+    </div>
+
+    <footer class="footer">Need help? Ask staff or call <strong>(555) 123‑4567</strong></footer>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
